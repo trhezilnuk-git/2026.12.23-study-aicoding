@@ -4,11 +4,11 @@
 
 - 「공용」 = 모든 화면이 실행하는 파일이다. 아래 「공용 파일」 목록과 「코드」 칸에 표시한다.
 - 「테스트」 칸의 라벨은 `manage.py test`에 그대로 붙인다. 「기능」 칸은 테스트 바로 위 주석의 기능 이름과 같은 말이다.
-- 문제 2 · 3 행의 「코드」 칸은 고치기 전 코드 기준이다.
+- 문제 2 행은 고친 뒤 코드 기준이다. `catalog/templatetags/member.py:discount_rate`는 컨텍스트 프로세서가 불러 모든 화면이 실행한다(F-PRICING-001~007).
 
 ## 공용 파일
 
-`bakery/settings.py`(공용) · `bakery/urls.py`(공용) · `bakery/diagnostics.py`(공용) · `catalog/urls.py`(공용) · `catalog/models.py`(공용) · `catalog/context_processors.py`(공용) · `templates/base.html`(공용) · `templates/partials/header_extra.html`(공용) · `templates/partials/nav_extra.html`(공용)
+`catalog/templatetags/member.py`(공용) · `bakery/settings.py`(공용) · `bakery/urls.py`(공용) · `bakery/diagnostics.py`(공용) · `catalog/urls.py`(공용) · `catalog/models.py`(공용) · `catalog/context_processors.py`(공용) · `templates/base.html`(공용) · `templates/partials/header_extra.html`(공용) · `templates/partials/nav_extra.html`(공용)
 
 ## 매핑
 
