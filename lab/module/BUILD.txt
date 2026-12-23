@@ -1,0 +1,4 @@
+module: module
+app_start_commit: cb166b2 (app 저장소의 태그 start)
+built_from: 강사 저장소 mod-start-r21 (079be87) (강사 저장소 기준이라 app의 커밋 해시와 다르다)
+교안: 이 패키지에 없다 — 교안 묶음 lab-교안.zip

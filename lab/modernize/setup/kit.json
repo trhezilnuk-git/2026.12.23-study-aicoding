@@ -1,0 +1,10 @@
+{
+  "kit": "modernize",
+  "round": "c1",
+  "uv": "0.13.12",
+  "python_legacy": "3.10.22",
+  "python_new": "3.12.16",
+  "exclude_newer": "2026-12-05T00:00:00Z",
+  "claude_min": "2.1.295",
+  "start_tag": "legacy-start"
+}

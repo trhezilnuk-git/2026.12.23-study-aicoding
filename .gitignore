@@ -1,3 +1,9 @@
 자료실/
 .serena/
 .DS_Store
+.venv/
+.tools/
+__pycache__/
+*.pyc
+bakerydemodb
+settings.local.json
